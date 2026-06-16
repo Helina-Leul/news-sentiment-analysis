@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+textblob
+nltk
+scikit-learn
+TA-Lib
+pynance
+yfinance
+jupyter
+pytest
